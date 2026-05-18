@@ -162,9 +162,3 @@ test("should return empty array if JSON is invalid", () => {
 Ba nhóm này cover được phần lớn những gì có thể sai trong một CLI tool đơn giản.
 
 ---
-
-## Kết
-
-Sau khi nghiên cứu về TDD, điều em rút ra không hẳn là "phải luôn luôn viết test trước". Mà là: _biết cách kiểm tra code là kỹ năng quan trọng_, dù code đó do em tự viết hay do AI sinh ra.
-
-Dùng AI mà không kiểm tra thì cũng như nhờ người khác làm bài tập hộ — kết quả có thể đúng, có thể sai, nhưng em không biết tại sao. TDD là một cách để em thực sự hiểu và kiểm soát những gì em đang build.
